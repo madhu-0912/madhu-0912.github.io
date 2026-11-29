@@ -6,6 +6,25 @@
 <meta name="description" content="Madhu Puppala: data scientist and data/ML engineer. Case studies, skills with evidence, and 111 solved problems.">
 <style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font-size:14px;-webkit-text-size-adjust:100%}img{max-width:100%}[hidden]{display:none!important}</style>
 <title>Madhu Puppala</title>
+<link rel="canonical" href="https://madhu-0912.github.io/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#edf1ee" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c1316" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Madhu Puppala">
+<meta property="og:title" content="Madhu Puppala · Data science and data/ML engineering">
+<meta property="og:description" content="Madhu Puppala: data scientist and data/ML engineer. Case studies, skills with evidence, and 111 solved problems.">
+<meta property="og:url" content="https://madhu-0912.github.io/">
+<meta property="og:image" content="https://madhu-0912.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Madhu Puppala: messy real-world data from robots and sensors, turned into answers people act on.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Madhu Puppala · Data science and data/ML engineering">
+<meta name="twitter:description" content="Madhu Puppala: data scientist and data/ML engineer. Case studies, skills with evidence, and 111 solved problems.">
+<meta name="twitter:image" content="https://madhu-0912.github.io/og-image.png">
+<script>try { const t = localStorage.getItem("theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}</script>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -68,6 +87,32 @@ nav.top .links a::after { content: ""; position: absolute; left: 0; right: 0; bo
 nav.top .links a:hover, nav.top .links a.on { color: var(--ink); }
 nav.top .links a:hover::after, nav.top .links a.on::after { transform: scaleX(1); }
 .progress { position: absolute; left: 0; bottom: -1px; height: 2px; width: 100%; background: var(--ping); transform-origin: left; transform: scaleX(var(--p, 0)); }
+
+/* Theme toggle: sun morphs into a crescent; switching sweeps the new theme out from the button */
+.mode-toggle {
+  flex: none; position: relative; width: 38px; height: 38px; padding: 0; display: grid; place-items: center;
+  color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 999px; cursor: pointer;
+  transition: color .2s ease, border-color .2s ease, box-shadow .25s ease, transform .15s ease;
+}
+.mode-toggle:hover { color: var(--ping); border-color: color-mix(in srgb, var(--ping) 55%, var(--line)); box-shadow: 0 0 0 4px color-mix(in srgb, var(--ping) 14%, transparent), 0 0 18px -4px color-mix(in srgb, var(--ping) 55%, transparent); }
+.mode-toggle:active { transform: scale(0.9); }
+.mode-toggle svg { width: 20px; height: 20px; overflow: visible; transition: transform .6s cubic-bezier(.2,.8,.2,1); }
+.mode-toggle .core { transform-origin: 12px 12px; transition: transform .6s cubic-bezier(.2,.8,.2,1); }
+.mode-toggle .bite { transition: transform .6s cubic-bezier(.2,.8,.2,1); }
+.mode-toggle .rays { transform-origin: 12px 12px; transition: transform .6s cubic-bezier(.2,.8,.2,1), opacity .35s ease; }
+.mode-toggle:hover .rays { transform: rotate(45deg); }
+:root[data-theme="dark"] .mode-toggle svg { transform: rotate(-30deg); }
+:root[data-theme="dark"] .mode-toggle .core { transform: scale(1.75); }
+:root[data-theme="dark"] .mode-toggle .bite { transform: translate(-12px, 6px); }
+:root[data-theme="dark"] .mode-toggle .rays { opacity: 0; transform: rotate(-90deg) scale(0.4); }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .mode-toggle svg { transform: rotate(-30deg); }
+  :root:not([data-theme="light"]) .mode-toggle .core { transform: scale(1.75); }
+  :root:not([data-theme="light"]) .mode-toggle .bite { transform: translate(-12px, 6px); }
+  :root:not([data-theme="light"]) .mode-toggle .rays { opacity: 0; transform: rotate(-90deg) scale(0.4); }
+}
+::view-transition-old(root), ::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
+::view-transition-new(root) { z-index: 9999; }
 
 /* Hero */
 .hero { padding-block: 56px 40px; }
@@ -308,6 +353,18 @@ footer b { font-family: var(--display); color: var(--ink); }
       <a href="#logbook">Archive</a>
       <a href="#contact">Contact</a>
     </div>
+    <button type="button" class="mode-toggle" id="mode-toggle" aria-label="Switch to dark theme" title="Switch to dark theme">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <mask id="mode-bite"><rect x="-6" y="-6" width="36" height="36" fill="#fff"/><circle class="bite" cx="30" cy="0" r="7" fill="#000"/></mask>
+        <g mask="url(#mode-bite)"><circle class="core" cx="12" cy="12" r="5" fill="currentColor"/></g>
+        <g class="rays" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="12" y1="1.5" x2="12" y2="3.5"/><line x1="12" y1="20.5" x2="12" y2="22.5"/>
+          <line x1="1.5" y1="12" x2="3.5" y2="12"/><line x1="20.5" y1="12" x2="22.5" y2="12"/>
+          <line x1="4.6" y1="4.6" x2="6" y2="6"/><line x1="18" y1="18" x2="19.4" y2="19.4"/>
+          <line x1="4.6" y1="19.4" x2="6" y2="18"/><line x1="18" y1="6" x2="19.4" y2="4.6"/>
+        </g>
+      </svg>
+    </button>
   </div>
   <div class="progress" id="progress"></div>
 </nav>
@@ -511,6 +568,8 @@ footer b { font-family: var(--display); color: var(--ink); }
         <code id="email">puppala.madhusudhan6@gmail.com</code>
         <button type="button" class="btn" id="copy">Copy email</button>
         <a class="btn ghost" href="https://linkedin.com/in/madhu-sudhan-reddy-puppala" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn ghost" href="https://github.com/madhu-0912" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn ghost" href="mailto:puppala.madhusudhan6@gmail.com?subject=Hello%20from%20your%20portfolio">Email me</a>
       </div>
     </div>
   </div>
@@ -530,6 +589,36 @@ footer b { font-family: var(--display); color: var(--ink); }
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const root = document.documentElement;
   const css = (name) => getComputedStyle(root).getPropertyValue(name).trim();
+
+  /* ---------- theme toggle ---------- */
+  const modeBtn = document.getElementById("mode-toggle");
+  const sysDark = matchMedia("(prefers-color-scheme: dark)");
+  const current = () => root.dataset.theme || (sysDark.matches ? "dark" : "light");
+  const labelMode = () => {
+    const next = current() === "dark" ? "light" : "dark";
+    modeBtn.setAttribute("aria-label", `Switch to ${next} theme`);
+    modeBtn.title = `Switch to ${next} theme`;
+  };
+  const setMode = (t) => {
+    root.dataset.theme = t;
+    try { localStorage.setItem("theme", t); } catch (e) {}
+    labelMode();
+  };
+  modeBtn.addEventListener("click", () => {
+    const next = current() === "dark" ? "light" : "dark";
+    if (reduce || !document.startViewTransition) { setMode(next); return; }
+    const r = modeBtn.getBoundingClientRect();
+    const x = r.left + r.width / 2, y = r.top + r.height / 2;
+    const end = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
+    document.startViewTransition(() => setMode(next)).ready.then(() => {
+      root.animate(
+        { clipPath: [`circle(0px at ${x}px ${y}px)`, `circle(${end}px at ${x}px ${y}px)`] },
+        { duration: 650, easing: "cubic-bezier(.2,.8,.2,1)", pseudoElement: "::view-transition-new(root)" }
+      );
+    }).catch(() => {});
+  });
+  sysDark.addEventListener("change", labelMode);
+  labelMode();
 
   /* ---------- reveal on scroll (opt-in, with a safety net) ---------- */
   const countUp = (el, delay) => {
