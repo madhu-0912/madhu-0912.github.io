@@ -3,26 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Madhu Puppala: data scientist and data/ML engineer. Case studies, skills with evidence, and 111 solved problems.">
+<meta name="description" content="Madhu Puppala: data scientist and data/ML engineer. High-volume data platforms, analytics people use, and ML in production, backed by 111 solved problems.">
 <style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font-size:14px;-webkit-text-size-adjust:100%}img{max-width:100%}[hidden]{display:none!important}</style>
 <title>Madhu Puppala</title>
 <link rel="canonical" href="https://madhu-0912.github.io/">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<meta name="theme-color" content="#edf1ee" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0c1316" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f7f4ee" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141312" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Madhu Puppala">
 <meta property="og:title" content="Madhu Puppala · Data science and data/ML engineering">
-<meta property="og:description" content="Madhu Puppala: data scientist and data/ML engineer. Case studies, skills with evidence, and 111 solved problems.">
+<meta property="og:description" content="Madhu Puppala: data scientist and data/ML engineer. High-volume data platforms, analytics people use, and ML in production, backed by 111 solved problems.">
 <meta property="og:url" content="https://madhu-0912.github.io/">
 <meta property="og:image" content="https://madhu-0912.github.io/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Madhu Puppala: messy real-world data from robots and sensors, turned into answers people act on.">
+<meta property="og:image:alt" content="Madhu Puppala: messy, high-volume real-world data, turned into answers people act on.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Madhu Puppala · Data science and data/ML engineering">
-<meta name="twitter:description" content="Madhu Puppala: data scientist and data/ML engineer. Case studies, skills with evidence, and 111 solved problems.">
+<meta name="twitter:description" content="Madhu Puppala: data scientist and data/ML engineer. High-volume data platforms, analytics people use, and ML in production, backed by 111 solved problems.">
 <meta name="twitter:image" content="https://madhu-0912.github.io/assets/og-image.png">
 <script>try { const t = localStorage.getItem("theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}</script>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -30,17 +30,17 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
-/* Layout: a survey plan. Hero = live acoustic-positioning sketch; then selected work, a stepped
+/* Layout: a survey plan. Hero = chaos-to-order particle chart; then selected work, a stepped
    "descent" through the stack, skills with evidence, lessons, and a searchable logbook. */
 :root {
-  --bg: #edf1ee;
-  --surface: #fbfcfa;
-  --ink: #132027;
-  --muted: #56656b;
-  --line: #d2dad5;
-  --accent: #1c5d92;
-  --ping: #d4532a;
-  --glass: rgba(237, 241, 238, 0.82);
+  --bg: #f7f4ee;
+  --surface: #fffdf9;
+  --ink: #1f1c18;
+  --muted: #6b645a;
+  --line: #e6dfd3;
+  --accent: #7a5f32;
+  --ping: #9c4a3c;
+  --glass: rgba(247, 244, 238, 0.82);
   --display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
   --body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
   --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
@@ -49,15 +49,18 @@
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #0c1316; --surface: #131c20; --ink: #e2ebe7; --muted: #8e9fa3; --line: #22313a;
-    --accent: #6cb2e8; --ping: #f27c53; --glass: rgba(12, 19, 22, 0.8); color-scheme: dark;
+    --bg: #141312; --surface: #1c1b19; --ink: #efeae2; --muted: #a39d93; --line: #2d2b27;
+    --accent: #d8c3a0; --ping: #d49a89; --glass: rgba(20, 19, 18, 0.8); color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
-  --bg: #0c1316; --surface: #131c20; --ink: #e2ebe7; --muted: #8e9fa3; --line: #22313a;
-  --accent: #6cb2e8; --ping: #f27c53; --glass: rgba(12, 19, 22, 0.8); color-scheme: dark;
+  --bg: #141312; --surface: #1c1b19; --ink: #efeae2; --muted: #a39d93; --line: #2d2b27;
+  --accent: #d8c3a0; --ping: #d49a89; --glass: rgba(20, 19, 18, 0.8); color-scheme: dark;
 }
 * { box-sizing: border-box; }
+/* Light text on dark looks heavier and fuzzier on macOS; grayscale smoothing keeps it crisp */
+:root[data-theme="dark"] body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; } }
 html { scroll-padding-top: calc(var(--nav-h) + 64px); }
 body { background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 16px; line-height: 1.6; }
 body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 30; background: var(--bg); }
@@ -113,6 +116,25 @@ nav.top .links a:hover::after, nav.top .links a.on::after { transform: scaleX(1)
 }
 ::view-transition-old(root), ::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
 ::view-transition-new(root) { z-index: 9999; }
+
+/* Ambient constellation behind the page */
+.ambient { position: fixed; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; }
+
+/* Section labels draw a short line */
+.sec-head .eyebrow::before { content: ""; display: inline-block; width: 28px; height: 1px; margin-right: 10px; vertical-align: middle; background: var(--ping); transform-origin: left; transition: transform .9s cubic-bezier(.2,.8,.2,1) .25s; }
+.js-motion .sec-head.reveal .eyebrow::before { transform: scaleX(0); }
+.js-motion .sec-head.reveal.in .eyebrow::before { transform: scaleX(1); }
+
+/* Side progress rail (wide screens) */
+.rail { position: fixed; left: 26px; top: 50%; transform: translateY(-50%); z-index: 15; display: none; gap: 26px; padding-block: 4px; }
+.rail::before, .rail::after { content: ""; position: absolute; left: 4px; top: 0; bottom: 0; width: 1px; background: var(--line); }
+.rail::after { background: var(--ping); transform-origin: top; transform: scaleY(var(--p, 0)); }
+.rail a { position: relative; z-index: 1; display: block; width: 9px; height: 9px; border-radius: 50%; background: var(--bg); border: 1px solid var(--muted); transition: background .3s ease, border-color .3s ease, transform .3s ease, box-shadow .3s ease; }
+.rail a.past { border-color: var(--ping); }
+.rail a.on { background: var(--ping); border-color: var(--ping); transform: scale(1.25); box-shadow: 0 0 0 4px color-mix(in srgb, var(--ping) 22%, transparent); }
+.rail a span { position: absolute; left: 18px; top: 50%; transform: translate(-4px, -50%); font-family: var(--mono); font-size: 0.7rem; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 2px 8px; white-space: nowrap; opacity: 0; pointer-events: none; transition: opacity .2s ease, transform .2s ease; }
+.rail a:hover span, .rail a:focus-visible span { opacity: 1; transform: translate(0, -50%); }
+@media (min-width: 1260px) { .rail { display: grid; } }
 
 /* Hero */
 .hero { padding-block: 56px 40px; }
@@ -191,6 +213,43 @@ section.block { padding-block: 72px 16px; }
 .card .ctitle { font-family: var(--display); font-weight: 700; font-size: 1.05rem; line-height: 1.25; }
 .card .cblurb { font-size: 0.9rem; color: var(--muted); line-height: 1.5; flex: 1; }
 .card .cskill { font-family: var(--mono); font-size: 0.7rem; color: var(--muted); border-top: 1px dashed var(--line); padding-top: 8px; }
+
+/* Domains */
+.domains { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.dom { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 18px; display: grid; gap: 10px; align-content: start; min-width: 0; transition: border-color .2s ease, transform .25s ease; }
+.dom:hover { border-color: var(--accent); transform: translateY(-2px); }
+.dom h3 { font-size: 1.05rem; font-weight: 700; }
+.dom p { font-size: 0.88rem; color: var(--muted); line-height: 1.5; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chips span { font-family: var(--mono); font-size: 0.7rem; color: var(--ink); background: color-mix(in srgb, var(--accent) 10%, transparent); border: 1px solid color-mix(in srgb, var(--accent) 25%, transparent); border-radius: 999px; padding: 2px 9px; }
+
+/* Tools ticker */
+.ticker { display: grid; gap: 12px; margin-top: 28px; padding-block: 8px 4px; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+.ticker .row { display: flex; gap: 0; width: max-content; animation: tick 48s linear infinite; }
+.ticker .row.rev { animation-direction: reverse; animation-duration: 56s; }
+.ticker:hover .row { animation-play-state: paused; }
+.ticker span { margin-right: 10px; font-family: var(--mono); font-size: 0.8rem; color: var(--ink); white-space: nowrap; padding: 7px 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); transition: border-color .2s ease, color .2s ease; }
+.ticker span:hover { border-color: var(--ping); color: var(--ping); }
+.ticker span i { font-style: normal; color: var(--ping); margin-right: 6px; }
+@keyframes tick { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .ticker { overflow-x: auto; } }
+
+/* Tilt + spotlight */
+.dom, .cap { position: relative; overflow: hidden; isolation: isolate; }
+.dom::before, .cap::before { content: ""; position: absolute; inset: 0; z-index: -1; opacity: 0; transition: opacity .25s ease; background: radial-gradient(240px circle at var(--mx, 50%) var(--my, 50%), color-mix(in srgb, var(--accent) 14%, transparent), transparent 70%); }
+.dom:hover::before, .cap:hover::before { opacity: 1; }
+.tilt { transition: transform .12s ease-out, border-color .2s ease, box-shadow .25s ease !important; will-change: transform; }
+
+/* Chips pop in */
+.js-motion .dom .chips span { opacity: 0; transform: scale(.6) translateY(6px); }
+.js-motion .dom.in .chips span { animation: pop .45s cubic-bezier(.2,.9,.3,1.4) both; animation-delay: calc(var(--c, 0) * 70ms + 350ms); }
+@keyframes pop { to { opacity: 1; transform: none; } }
+
+/* Magnetic buttons */
+.btn.mag { transition: transform .18s ease-out, background .2s ease, color .2s ease, border-color .2s ease; }
+
+/* Decoding headings */
+h2.decoding { font-variant-ligatures: none; }
 
 /* Descent */
 .descent { position: relative; display: grid; grid-template-columns: 110px repeat(7, minmax(0, 1fr)); grid-template-rows: repeat(5, minmax(64px, auto)); gap: 0 8px; }
@@ -297,8 +356,8 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: s
 footer b { font-family: var(--display); color: var(--ink); }
 
 /* Reveal on scroll: content is visible by default; JS opts in only when it can animate. */
-.js-motion .reveal { opacity: 0; transform: translateY(18px); transition: opacity .6s ease, transform .6s cubic-bezier(.2,.8,.2,1); transition-delay: calc(var(--d, 0) * 70ms); }
-.js-motion .reveal.in { opacity: 1; transform: none; }
+.js-motion .reveal { opacity: 0; transform: perspective(900px) translateY(34px) rotateX(9deg) scale(.98); transform-origin: 50% 100%; filter: blur(6px); transition: opacity .8s ease, transform .9s cubic-bezier(.2,.8,.2,1), filter .8s ease; transition-delay: calc(var(--d, 0) * 80ms); }
+.js-motion .reveal.in { opacity: 1; transform: none; filter: none; }
 .js-motion .cap .bar i { transform: scaleX(0); transition: transform 1.2s cubic-bezier(.2,.8,.2,1) .25s; }
 .js-motion .cap.in .bar i { transform: scaleX(1); }
 .js-motion .descent .step { opacity: 0; transform: translateY(-14px); }
@@ -322,12 +381,14 @@ footer b { font-family: var(--display); color: var(--ink); }
   .caps { grid-template-columns: minmax(0, 1fr); }
   .theme { grid-template-columns: minmax(0, 1fr); gap: 12px; }
   .cards { grid-template-columns: minmax(0, 1fr); }
+  .domains { grid-template-columns: minmax(0, 1fr); }
   .skills { grid-template-columns: minmax(0, 1fr); }
   .descent { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; gap: 8px; }
   .descent .layer-band, .descent .layer-label, .descent svg { display: none; }
   .descent .step { grid-column: 1 !important; grid-row: auto !important; margin: 0; margin-left: calc((var(--depth) - 1) * 7%); }
   .phase-panel { grid-template-columns: minmax(0, 1fr); }
   nav.top .me span { display: none; }
+  nav.top .links { -webkit-mask-image: linear-gradient(90deg, #000 80%, transparent); mask-image: linear-gradient(90deg, #000 80%, transparent); padding-right: 24px; }
   summary .s { display: none; }
   details.entry > summary { grid-template-columns: 3.8em minmax(0, 1fr); }
   .body { padding-left: 6px; }
@@ -347,6 +408,7 @@ footer b { font-family: var(--display); color: var(--ink); }
     <a class="me" href="#top">Madhu<i>.</i><span>&nbsp;Puppala</span></a>
     <div class="links">
       <a href="#work">Work</a>
+      <a href="#domains">Domains</a>
       <a href="#skills">Skills</a>
       <a href="#descent">Journey</a>
       <a href="#lessons">Lessons</a>
@@ -368,13 +430,16 @@ footer b { font-family: var(--display); color: var(--ink); }
   </div>
   <div class="progress" id="progress"></div>
 </nav>
+<nav class="rail" id="rail" aria-label="Section progress">
+  <a href="#top"><span>Top</span></a><a href="#work"><span>Work</span></a><a href="#domains"><span>Domains</span></a><a href="#descent"><span>Journey</span></a><a href="#skills"><span>Skills</span></a><a href="#lessons"><span>Lessons</span></a><a href="#logbook"><span>Archive</span></a><a href="#contact"><span>Contact</span></a>
+</nav>
 
 <header class="hero" id="top">
   <div class="wrap">
     <div class="hero-text">
-      <span class="eyebrow">Data scientist &middot; Data &amp; ML engineer &middot; Robotics</span>
+      <span class="eyebrow">Data scientist &middot; Data &amp; ML engineer &middot; Analytics platforms</span>
       <h1>Madhu Puppala<span class="dot">.</span></h1>
-      <p class="lead">I turn messy real-world data from robots and sensors into answers people act on, and build the pipelines, platforms and tools that make those answers fast and trustworthy.</p>
+      <p class="lead">I turn messy, high-volume real-world data into answers people act on, and build the pipelines, platforms and tools that make those answers fast and trustworthy.</p>
       <ul class="facts">
         <li><b data-to="111">111</b><span>problems solved</span></li>
         <li><b data-to="124">124</b><span>skills, with proof</span></li>
@@ -386,12 +451,11 @@ footer b { font-family: var(--display); color: var(--ink); }
       </div>
     </div>
     <figure class="plan" style="margin:0">
-      <canvas id="sonar" aria-label="Animated sketch of a positioning system: a robot drives a figure eight while its pings reach four fixed stations; one station always hears late. Click to send a ping from anywhere." role="img"></canvas>
+      <canvas id="sonar" aria-label="Animated particles: a messy cloud of data points flows together into a clean chart (a trend line, a bar breakdown, then clusters with a fit line), holds, and scatters again. Outliers stay highlighted in orange. Move the pointer to stir the data; click to scatter it." role="img"></canvas>
       <figcaption>
-        <i style="--k: var(--accent)">robot &amp; position fix</i>
-        <i style="--k: var(--ink)">fixed stations</i>
-        <i style="--k: var(--ping)">the late one</i>
-        <span>Click to ping.</span>
+        <i style="--k: var(--accent)">data points</i>
+        <i style="--k: var(--ping)">outliers, kept in view</i>
+        <span>Move to stir. Click to scatter.</span>
       </figcaption>
     </figure>
   </div>
@@ -400,7 +464,7 @@ footer b { font-family: var(--display); color: var(--ink); }
 <section class="highlights" aria-label="Highlights">
   <div class="wrap">
     <a class="hl reveal" href="#p1"><b><span data-to="5">5</span>&times;</b><span>faster dashboards: half a minute per chart down to seconds</span></a>
-    <a class="hl reveal" href="#p34"><b>~<span data-to="10">10</span>&times;</b><span>faster on-site data extraction on field hardware</span></a>
+    <a class="hl reveal" href="#p34"><b>~<span data-to="10">10</span>&times;</b><span>faster on-site data extraction on edge hardware</span></a>
     <a class="hl reveal" href="#p15"><b><span data-to="25">25</span>&times;</b><span>overstatement caught in a storage metric everyone trusted</span></a>
     <a class="hl reveal" href="#p110"><b>~<span data-to="10">10</span>&times;</b><span>faster renders, spread across a cluster with safe retries</span></a>
   </div>
@@ -412,12 +476,31 @@ footer b { font-family: var(--display); color: var(--ink); }
       <div class="sec-head reveal">
         <span class="eyebrow">Case studies</span>
         <h2>Selected work</h2>
-        <p>Twelve problems picked for range: root causes, trustworthy measurement, systems that hold up, and tools that work in the field. Each opens the full write-up.</p>
+        <p>Twelve problems picked for range: root causes, trustworthy measurement, systems that hold up, and tools that work at the edge. Each opens the full write-up.</p>
       </div>
       <div class="theme"><div class="theme-head reveal"><h3>Root causes</h3><p>Following a symptom down until the cause has nowhere left to hide.</p></div><div class="cards"><a class="card reveal" href="#p26"><span class="no">No.&nbsp;026</span><span class="ctitle">Extraction reported success and dropped rows</span><span class="cblurb">Extraction reported success while silently dropping rows. The guard meant to stop it had never run once: it was gated on a set nobody populated.</span><span class="cskill">Format internals, dead-flag root cause</span></a><a class="card reveal" href="#p78"><span class="no">No.&nbsp;078</span><span class="ctitle">One station in the array always heard the ping late</span><span class="cblurb">One outlier flag hid two different mechanisms. Rebuilt the picker from raw audio, ruled out geometry, heading and clock drift one at a time, and designed the experiment the data could not replace.</span><span class="cskill">Signal forensics, hypothesis elimination</span></a><a class="card reveal" href="#p102"><span class="no">No.&nbsp;102</span><span class="ctitle">A scan path drew figure eights the wheels could not see</span><span class="cblurb">Figure-eight scan paths were sideways creep the wheels could not sense, then amplified by the localiser. Three independent position sources, compared leg by leg, separated the physics from the estimator.</span><span class="cskill">Three-source drift comparison</span></a></div></div>
 <div class="theme"><div class="theme-head reveal"><h3>Measurement you can trust</h3><p>Checking the instrument before believing the reading.</p></div><div class="cards"><a class="card reveal" href="#p15"><span class="no">No.&nbsp;015</span><span class="ctitle">A row count overstated live data by 25x</span><span class="cblurb">A row-count statistic overstated live data by up to 25x because it was cumulative, not live. Capacity and retention decisions now start from real numbers.</span><span class="cskill">Metric scepticism, cross-validation</span></a><a class="card reveal" href="#p68"><span class="no">No.&nbsp;068</span><span class="ctitle">A chart said a solver stage never ran; it always did</span><span class="cblurb">A chart said a solver stage often never ran. It ran on every request; the parser was misattributing refusals. Reproduced the original table exactly before changing a line.</span><span class="cskill">Validating the instrument first</span></a><a class="card reveal" href="#p63"><span class="no">No.&nbsp;063</span><span class="ctitle">A pre-flight check that could not have failed</span><span class="cblurb">A pre-flight check was structurally unable to fail. Pass, fail and could-not-measure became three distinct outcomes, tested through the real entry point.</span><span class="cskill">Three-outcome verification</span></a></div></div>
 <div class="theme"><div class="theme-head reveal"><h3>Systems that hold up</h3><p>Performance and reliability, measured one layer down.</p></div><div class="cards"><a class="card reveal" href="#p1"><span class="no">No.&nbsp;001</span><span class="ctitle">A telemetry dashboard took 30 seconds to draw one chart</span><span class="cblurb">One chart took half a minute to draw. WebGL, lazy queries and a downsampler that keeps transients made it seconds, and turned a report into something people explore.</span><span class="cskill">Profiling, renderer choice, lazy execution</span></a><a class="card reveal" href="#p47"><span class="no">No.&nbsp;047</span><span class="ctitle">Readers slowed, ingest got the blame, two tables were the cause</span><span class="cblurb">Readers slowed and ingest took the blame. Catalog metadata pointed at two fragmented tables that made cold scans roughly 30x slower.</span><span class="cskill">Catalog-metadata performance forensics</span></a><a class="card reveal" href="#p110"><span class="no">No.&nbsp;110</span><span class="ctitle">One bad node lost a whole chunked render at its last chunk</span><span class="cblurb">One flaky node lost a whole chunked render at its last chunk. Failures are now classified before retrying, finished chunks are kept, and runs resume.</span><span class="cskill">Classify failures before retrying</span></a></div></div>
-<div class="theme"><div class="theme-head reveal"><h3>Out in the field</h3><p>Tools that work on a robot&#x27;s schedule, not the office&#x27;s.</p></div><div class="cards"><a class="card reveal" href="#p60"><span class="no">No.&nbsp;060</span><span class="ctitle">A recorder changed format and stations came up empty</span><span class="cblurb">A recorder changed its on-disk format overnight and stations came up empty. Reverse-engineered the new layout and parsed both generations in one corpus.</span><span class="cskill">Binary format reverse engineering</span></a><a class="card reveal" href="#p87"><span class="no">No.&nbsp;087</span><span class="ctitle">Field dashboards could not reach the warehouse they queried</span><span class="cblurb">Field dashboards queried a warehouse the field machine could not reach. Swapped one connection for a local catalog shaped like the warehouse; nothing else changed.</span><span class="cskill">A warehouse-shaped local catalog</span></a><a class="card reveal" href="#p106"><span class="no">No.&nbsp;106</span><span class="ctitle">Camera odometry tracked dirt on its own window</span><span class="cblurb">A downward camera read as stationary because its strongest features were dirt on its own window. Scoring only against ground truth also exposed a scale error inherited from calibration.</span><span class="cskill">Removing sensor-attached artefacts</span></a></div></div>
+<div class="theme"><div class="theme-head reveal"><h3>Edge and offline</h3><p>Tools that work where the network and the hardware don&#x27;t cooperate.</p></div><div class="cards"><a class="card reveal" href="#p60"><span class="no">No.&nbsp;060</span><span class="ctitle">A recorder changed format and stations came up empty</span><span class="cblurb">A recorder changed its on-disk format overnight and stations came up empty. Reverse-engineered the new layout and parsed both generations in one corpus.</span><span class="cskill">Binary format reverse engineering</span></a><a class="card reveal" href="#p87"><span class="no">No.&nbsp;087</span><span class="ctitle">Field dashboards could not reach the warehouse they queried</span><span class="cblurb">Field dashboards queried a warehouse the field machine could not reach. Swapped one connection for a local catalog shaped like the warehouse; nothing else changed.</span><span class="cskill">A warehouse-shaped local catalog</span></a><a class="card reveal" href="#p106"><span class="no">No.&nbsp;106</span><span class="ctitle">Camera odometry tracked dirt on its own window</span><span class="cblurb">A downward camera read as stationary because its strongest features were dirt on its own window. Scoring only against ground truth also exposed a scale error inherited from calibration.</span><span class="cskill">Removing sensor-attached artefacts</span></a></div></div>
+    </div>
+  </section>
+
+  <section class="block" id="domains">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Beyond robotics</span>
+        <h2>The same problems, in any data-heavy domain</h2>
+        <p>Robots were the proving ground. The work underneath, high-volume data, trustworthy platforms, analytics people use and ML in production, is what every data-heavy team needs. Each area links to the problems that prove it.</p>
+      </div>
+      <div class="domains">
+<div class="dom reveal"><h3>High-volume time-series data</h3><p>Millions of rows per signal, made fast to query, chart and explore.</p><div class="chips"><span style="--c:0">IoT &amp; manufacturing</span><span style="--c:1">Energy &amp; utilities</span><span style="--c:2">Automotive</span><span style="--c:3">Market data</span><span style="--c:4">Observability</span></div><span class="pev"><a href="#p1">001</a> <a href="#p47">047</a></span></div>
+<div class="dom reveal"><h3>Data platforms and lakehouses</h3><p>Versioned catalogs, schema evolution, retention and ingest you can trust, on Kubernetes.</p><div class="chips"><span style="--c:0">SaaS</span><span style="--c:1">E-commerce</span><span style="--c:2">Finance</span><span style="--c:3">Any data-heavy team</span></div><span class="pev"><a href="#p21">021</a> <a href="#p47">047</a></span></div>
+<div class="dom reveal"><h3>Analytics people actually use</h3><p>Dashboards, semantic layers and BI that turn a report into something people explore.</p><div class="chips"><span style="--c:0">Product analytics</span><span style="--c:1">Operations</span><span style="--c:2">Healthcare ops</span><span style="--c:3">Retail</span></div><span class="pev"><a href="#p1">001</a> <a href="#p23">023</a></span></div>
+<div class="dom reveal"><h3>ML and AI in production</h3><p>Model inference across languages, experiment infrastructure, and on-prem LLM tools with guarantees in code.</p><div class="chips"><span style="--c:0">AI products</span><span style="--c:1">Internal copilots</span><span style="--c:2">Regulated industries</span></div><span class="pev"><a href="#p23">023</a> <a href="#p24">024</a> <a href="#p27">027</a></span></div>
+<div class="dom reveal"><h3>Data quality and trustworthy metrics</h3><p>Catching the silent errors: numbers that look fine and are wrong.</p><div class="chips"><span style="--c:0">Finance &amp; insurance</span><span style="--c:1">Healthcare</span><span style="--c:2">Regulated reporting</span></div><span class="pev"><a href="#p15">015</a> <a href="#p26">026</a></span></div>
+<div class="dom reveal"><h3>Edge, offline and field systems</h3><p>Pipelines and tools that run on constrained hardware with unreliable networks.</p><div class="chips"><span style="--c:0">Logistics</span><span style="--c:1">Energy field ops</span><span style="--c:2">Agritech</span><span style="--c:3">Defence &amp; maritime</span></div><span class="pev"><a href="#p34">034</a> <a href="#p60">060</a> <a href="#p87">087</a></span></div>
+      </div>
+      <div class="ticker reveal" aria-label="Tools I use"><div class="row"><div style="display:contents"><span><i>&#9679;</i>Python</span><span><i>&#9679;</i>SQL</span><span><i>&#9679;</i>DuckDB</span><span><i>&#9679;</i>Polars</span><span><i>&#9679;</i>pandas</span><span><i>&#9679;</i>dbt</span><span><i>&#9679;</i>Postgres</span><span><i>&#9679;</i>Parquet</span><span><i>&#9679;</i>DuckLake</span><span><i>&#9679;</i>Plotly</span><span><i>&#9679;</i>Dash</span><span><i>&#9679;</i>Apache Superset</span><span><i>&#9679;</i>Panel</span></div><div style="display:contents" aria-hidden="true"><span><i>&#9679;</i>Python</span><span><i>&#9679;</i>SQL</span><span><i>&#9679;</i>DuckDB</span><span><i>&#9679;</i>Polars</span><span><i>&#9679;</i>pandas</span><span><i>&#9679;</i>dbt</span><span><i>&#9679;</i>Postgres</span><span><i>&#9679;</i>Parquet</span><span><i>&#9679;</i>DuckLake</span><span><i>&#9679;</i>Plotly</span><span><i>&#9679;</i>Dash</span><span><i>&#9679;</i>Apache Superset</span><span><i>&#9679;</i>Panel</span></div></div><div class="row rev"><div style="display:contents"><span><i>&#9679;</i>ONNX Runtime</span><span><i>&#9679;</i>XGBoost</span><span><i>&#9679;</i>OpenCV</span><span><i>&#9679;</i>SciPy</span><span><i>&#9679;</i>vLLM</span><span><i>&#9679;</i>Ollama</span><span><i>&#9679;</i>MCP</span><span><i>&#9679;</i>Docker</span><span><i>&#9679;</i>Kubernetes</span><span><i>&#9679;</i>Helm</span><span><i>&#9679;</i>Argo CD</span><span><i>&#9679;</i>Airflow</span><span><i>&#9679;</i>Ray</span><span><i>&#9679;</i>Celery</span><span><i>&#9679;</i>Redis</span><span><i>&#9679;</i>S3</span></div><div style="display:contents" aria-hidden="true"><span><i>&#9679;</i>ONNX Runtime</span><span><i>&#9679;</i>XGBoost</span><span><i>&#9679;</i>OpenCV</span><span><i>&#9679;</i>SciPy</span><span><i>&#9679;</i>vLLM</span><span><i>&#9679;</i>Ollama</span><span><i>&#9679;</i>MCP</span><span><i>&#9679;</i>Docker</span><span><i>&#9679;</i>Kubernetes</span><span><i>&#9679;</i>Helm</span><span><i>&#9679;</i>Argo CD</span><span><i>&#9679;</i>Airflow</span><span><i>&#9679;</i>Ray</span><span><i>&#9679;</i>Celery</span><span><i>&#9679;</i>Redis</span><span><i>&#9679;</i>S3</span></div></div></div>
     </div>
   </section>
 
@@ -456,7 +539,7 @@ footer b { font-family: var(--display); color: var(--ink); }
 <div class="cap reveal" style="--w:0.935"><div class="cap-top"><h3>Data engineering</h3><span>29 problems</span></div><div class="bar"><i></i></div><p>Lakehouse / versioned-catalog architecture · Schema evolution · Data lifecycle and retention</p></div>
 <div class="cap reveal" style="--w:0.839"><div class="cap-top"><h3>Analytics engineering and visualisation</h3><span>26 problems</span></div><div class="bar"><i></i></div><p>Interactive dashboard architecture · Rendering performance at millions of points · Cross-chart interaction</p></div>
 <div class="cap reveal" style="--w:0.710"><div class="cap-top"><h3>Machine learning and signal processing</h3><span>22 problems</span></div><div class="bar"><i></i></div><p>Inference integration (ONNX) across C++, bindings and Python · Model experimentation infrastructure · Reasoning about inference non-determinism and confidence outputs</p></div>
-<div class="cap reveal" style="--w:0.710"><div class="cap-top"><h3>Robotics domain</h3><span>22 problems</span></div><div class="bar"><i></i></div><p>Robot-frame to world-frame transforms and basis conventions · Pose, odometry and orientation representations (quaternion/Euler) · Localisation diagnostics</p></div>
+<div class="cap reveal" style="--w:0.710"><div class="cap-top"><h3>Robotics and spatial data</h3><span>22 problems</span></div><div class="bar"><i></i></div><p>Robot-frame to world-frame transforms and basis conventions · Pose, odometry and orientation representations (quaternion/Euler) · Localisation diagnostics</p></div>
 <div class="cap reveal" style="--w:0.645"><div class="cap-top"><h3>Systems and performance</h3><span>20 problems</span></div><div class="bar"><i></i></div><p>Concurrency · Parallelism grain selection and CPU oversubscription avoidance · Query planning for memory-bounded aggregation</p></div>
 <div class="cap reveal" style="--w:0.419"><div class="cap-top"><h3>Platform and infrastructure</h3><span>13 problems</span></div><div class="bar"><i></i></div><p>Containerised service deployment on Kubernetes · Deploying software against an execution model it was not designed for · Major-version upgrade validation against a clone of real state</p></div>
 <div class="cap reveal" style="--w:0.097"><div class="cap-top"><h3>AI engineering</h3><span>3 problems</span></div><div class="bar"><i></i></div><p>On-premises LLM serving and inference tuning · Natural-language-to-SQL agent design · Structural safety guarantees via SQL parsing, not prompting</p></div>
@@ -469,7 +552,7 @@ footer b { font-family: var(--display); color: var(--ink); }
 <details class="area reveal"><summary><span class="an">Platform and infrastructure</span><span class="ac">12 skills</span></summary><ul><li><span class="sk">Containerised service deployment on Kubernetes</span><span class="ev"><a href="#p20" title="Every new question required an engineer">020</a><a href="#p22" title="Exposing analytics to AI assistants safely">022</a></span></li><li><span class="sk">Deploying software against an execution model it was not designed for</span><span class="ev"><a href="#p20" title="Every new question required an engineer">020</a></span></li><li><span class="sk">Major-version upgrade validation against a clone of real state</span><span class="ev"><a href="#p21" title="A major upgrade with nowhere safe to test it">021</a></span></li><li><span class="sk">Create-only deployment for cheap rollback; version pinning</span><span class="ev"><a href="#p21" title="A major upgrade with nowhere safe to test it">021</a></span></li><li><span class="sk">Secret handling in a GitOps workflow</span><span class="ev"><a href="#p21" title="A major upgrade with nowhere safe to test it">021</a><a href="#p22" title="Exposing analytics to AI assistants safely">022</a></span></li><li><span class="sk">Building for dependency-constrained offline environments</span><span class="ev"><a href="#p35" title="Field teams wanted moments, not everything">035</a></span></li><li><span class="sk">Pipeline orchestration and stage wiring</span><span class="ev"><a href="#p19" title="Derived tables were ad-hoc scripts">019</a><a href="#p38" title="Verification called an unmounted share &quot;corrupt data&quot;">038</a></span></li><li><span class="sk">Kubernetes/Helm sidecar deployment with probes for a vendored report</span><span class="ev"><a href="#p46" title="A one-shot HTML report needed hosting per run">046</a></span></li><li><span class="sk">Deployment-only symptoms: process-lifetime state across workers and restarts</span><span class="ev"><a href="#p53" title="New data never appeared until the pods restarted">053</a></span></li><li><span class="sk">Distributed task design: failure-classified retries, keeping finished work, idempotent resume</span><span class="ev"><a href="#p110" title="One bad node lost a whole chunked render at its last chunk">110</a></span></li><li><span class="sk">Orchestration correctness: retry gates, task races, reading the server's terminal record</span><span class="ev"><a href="#p95" title="A backlog sat untouched after its fix; the retry ran only on new work">095</a><a href="#p96" title="A side task raced the corpus build and tore it">096</a><a href="#p109" title="A night showed uploaded while the lake had rejected it">109</a></span></li><li><span class="sk">Scheduler and alerting health: heartbeats a probe can check</span><span class="ev"><a href="#p84" title="BI alerts had silently stopped: a hung scheduler, a default base URL">084</a></span></li></ul></details>
 <details class="area reveal"><summary><span class="an">Machine learning and signal processing</span><span class="ac">19 skills</span></summary><ul><li><span class="sk">Inference integration (ONNX) across C++, bindings and Python</span><span class="ev"><a href="#p27" title="Improving a model meant reprocessing everything">027</a></span></li><li><span class="sk">Model experimentation infrastructure: windowed recalculation, variant outputs</span><span class="ev"><a href="#p27" title="Improving a model meant reprocessing everything">027</a></span></li><li><span class="sk">Reasoning about inference non-determinism and confidence outputs</span><span class="ev"><a href="#p28" title="The same input produced different results">028</a></span></li><li><span class="sk">Learned filtering (gradient-boosted cascade) replacing a fixed rule</span><span class="ev"><a href="#p29" title="A filter deleted the data needed to evaluate it">029</a></span></li><li><span class="sk">Training-data thinking: retaining what a filter would have discarded</span><span class="ev"><a href="#p29" title="A filter deleted the data needed to evaluate it">029</a></span></li><li><span class="sk">Classical CV: rotation-invariant matching, edge-snapping selection, region detection</span><span class="ev"><a href="#p30" title="An automated check that was confidently wrong">030</a></span></li><li><span class="sk">Waveform / echo interpretation and derived measurement pipelines</span><span class="ev"><a href="#p27" title="Improving a model meant reprocessing everything">027</a><a href="#p29" title="A filter deleted the data needed to evaluate it">029</a></span></li><li><span class="sk">Signal correlation and matching across repeated observations</span><span class="ev"><a href="#p36" title="Diagnosing a ranging system from raw log lines">036</a></span></li><li><span class="sk">Transient detection: per-bin background whitening, matched filtering, template validation</span><span class="ev"><a href="#p67" title="A detector passed every test, then missed most events">067</a><a href="#p69" title="Adopting the reference detector made results worse at first">069</a><a href="#p58" title="Every clip was silent; the frame counter drifted all night">058</a></span></li><li><span class="sk">Signal forensics: rebuilding a production picker against raw audio</span><span class="ev"><a href="#p78" title="One station in the array always heard the ping late">078</a></span></li><li><span class="sk">Numerical differentiation of jittery pose streams (resampling, Savitzky-Golay, spectral cutoffs)</span><span class="ev"><a href="#p73" title="Ground-truth acceleration read timestamp jitter as motion">073</a></span></li><li><span class="sk">Clock alignment: windowed cross-correlation and weighted drift fits</span><span class="ev"><a href="#p74" title="One clock offset for a night was wrong at both ends">074</a></span></li><li><span class="sk">Robust estimation and recognising non-identifiability</span><span class="ev"><a href="#p77" title="A self-calibration looked better, then walked away">077</a></span></li><li><span class="sk">Model archive hygiene: input contracts, generations compared by content hash</span><span class="ev"><a href="#p66" title="Most archived model generations could no longer be run">066</a></span></li><li><span class="sk">Defensive numerics: null vs equality vs finiteness on floats</span><span class="ev"><a href="#p56" title="A heatmap rendered one flat colour from a few NaNs">056</a></span></li><li><span class="sk">Clock modelling: epoch bounds, gap recovery, bias absorbed into a fit</span><span class="ev"><a href="#p91" title="Clocks placed hours late; their set evidence went uncounted">091</a><a href="#p93" title="A gap recovery placed a boot&#x27;s first minute too early">093</a><a href="#p99" title="One pre-sync sample unbounded a clock epoch">099</a><a href="#p105" title="A firmware hold was absorbed into the fitted emission clock">105</a></span></li><li><span class="sk">Estimation without ground truth: geometric bounds, closure identities, grid posteriors</span><span class="ev"><a href="#p97" title="A position solved by hand from a flattened ranging export">097</a></span></li><li><span class="sk">Sizing tolerances from the tail of a measured distribution, not its median</span><span class="ev"><a href="#p92" title="Raw waveforms too big to bring back, so never seen">092</a></span></li><li><span class="sk">Camera geometry: downward visual odometry, fisheye and homography projection, mosaicking</span><span class="ev"><a href="#p106" title="Camera odometry tracked dirt on its own window">106</a><a href="#p111" title="Camera frames could not be mapped without the heading convention">111</a></span></li></ul></details>
 <details class="area reveal"><summary><span class="an">AI engineering</span><span class="ac">7 skills</span></summary><ul><li><span class="sk">On-premises LLM serving and inference tuning</span><span class="ev"><a href="#p23" title="A NL query interface that must never write">023</a><a href="#p24" title="An AI summary that called everything an anomaly">024</a></span></li><li><span class="sk">Natural-language-to-SQL agent design</span><span class="ev"><a href="#p23" title="A NL query interface that must never write">023</a></span></li><li><span class="sk">Structural safety guarantees via SQL parsing, not prompting</span><span class="ev"><a href="#p23" title="A NL query interface that must never write">023</a></span></li><li><span class="sk">Retrieval-style schema selection to fit context limits</span><span class="ev"><a href="#p23" title="A NL query interface that must never write">023</a></span></li><li><span class="sk">Semantic layer design over physical schemas</span><span class="ev"><a href="#p23" title="A NL query interface that must never write">023</a></span></li><li><span class="sk">Separating deterministic detection from model narration</span><span class="ev"><a href="#p24" title="An AI summary that called everything an anomaly">024</a></span></li><li><span class="sk">Model Context Protocol tool servers</span><span class="ev"><a href="#p22" title="Exposing analytics to AI assistants safely">022</a></span></li></ul></details>
-<details class="area reveal"><summary><span class="an">Robotics domain</span><span class="ac">13 skills</span></summary><ul><li><span class="sk">Robot-frame to world-frame transforms and basis conventions</span><span class="ev"><a href="#p31" title="A heatmap that looked right and was mirrored">031</a><a href="#p11" title="Two coordinate frames put overlays in the wrong place">011</a></span></li><li><span class="sk">Pose, odometry and orientation representations (quaternion/Euler)</span><span class="ev"><a href="#p1" title="A telemetry dashboard took 30 seconds to draw one chart">001</a><a href="#p25" title="Hardware problems found only after ruining a run">025</a></span></li><li><span class="sk">Localisation diagnostics: drift, disagreement between estimators, corrections</span><span class="ev"><a href="#p33" title="Deriving a transform, then choosing not to ship it">033</a><a href="#p36" title="Diagnosing a ranging system from raw log lines">036</a></span></li><li><span class="sk">Acoustic ranging and multilateration geometry</span><span class="ev"><a href="#p36" title="Diagnosing a ranging system from raw log lines">036</a></span></li><li><span class="sk">Robot log/recording formats and topic-level extraction</span><span class="ev"><a href="#p34" title="Extraction was too slow to be used in the field">034</a><a href="#p35" title="Field teams wanted moments, not everything">035</a></span></li><li><span class="sk">Multi-stream sensor time synchronisation</span><span class="ev"><a href="#p35" title="Field teams wanted moments, not everything">035</a></span></li><li><span class="sk">Inertial sensor health: bias, drift, thermal dependence</span><span class="ev"><a href="#p25" title="Hardware problems found only after ruining a run">025</a><a href="#p18" title="Historical telemetry could not be joined with current data">018</a></span></li><li><span class="sk">Relative rotation via quaternions; rigid-body kinematics and lever arms</span><span class="ev"><a href="#p49" title="A sample-count request hid a stale sensor-rate assumption">049</a><a href="#p73" title="Ground-truth acceleration read timestamp jitter as motion">073</a></span></li><li><span class="sk">Positioning ground truth: survey phases, motion capture, outside-in fixes</span><span class="ev"><a href="#p54" title="An error join that was already solved, plus one unwritten rule">054</a><a href="#p73" title="Ground-truth acceleration read timestamp jitter as motion">073</a><a href="#p77" title="A self-calibration looked better, then walked away">077</a></span></li><li><span class="sk">Separating a software defect from a change in robot or firmware behaviour</span><span class="ev"><a href="#p51" title="Heat maps turned to smears after one new run">051</a><a href="#p71" title="New firmware fired ping trains; ingest called it corrupt">071</a></span></li><li><span class="sk">Field recorder fleets: device identity, lossy transport, multi-night media</span><span class="ev"><a href="#p60" title="A recorder changed format and stations came up empty">060</a><a href="#p72" title="Clips cut from the wrong recorder, named by its mount point">072</a><a href="#p76" title="Station media held four nights; the pipeline saw one">076</a></span></li><li><span class="sk">Odometry failure modes: sideways creep wheels cannot see, estimators that amplify it</span><span class="ev"><a href="#p102" title="A scan path drew figure eights the wheels could not see">102</a><a href="#p106" title="Camera odometry tracked dirt on its own window">106</a></span></li><li><span class="sk">Frame and heading conventions across teams, settled empirically when undocumented</span><span class="ev"><a href="#p101" title="A beacon overlay vanished when an angle became a compass bearing">101</a><a href="#p111" title="Camera frames could not be mapped without the heading convention">111</a></span></li></ul></details>
+<details class="area reveal"><summary><span class="an">Robotics and spatial data</span><span class="ac">13 skills</span></summary><ul><li><span class="sk">Robot-frame to world-frame transforms and basis conventions</span><span class="ev"><a href="#p31" title="A heatmap that looked right and was mirrored">031</a><a href="#p11" title="Two coordinate frames put overlays in the wrong place">011</a></span></li><li><span class="sk">Pose, odometry and orientation representations (quaternion/Euler)</span><span class="ev"><a href="#p1" title="A telemetry dashboard took 30 seconds to draw one chart">001</a><a href="#p25" title="Hardware problems found only after ruining a run">025</a></span></li><li><span class="sk">Localisation diagnostics: drift, disagreement between estimators, corrections</span><span class="ev"><a href="#p33" title="Deriving a transform, then choosing not to ship it">033</a><a href="#p36" title="Diagnosing a ranging system from raw log lines">036</a></span></li><li><span class="sk">Acoustic ranging and multilateration geometry</span><span class="ev"><a href="#p36" title="Diagnosing a ranging system from raw log lines">036</a></span></li><li><span class="sk">Robot log/recording formats and topic-level extraction</span><span class="ev"><a href="#p34" title="Extraction was too slow to be used in the field">034</a><a href="#p35" title="Field teams wanted moments, not everything">035</a></span></li><li><span class="sk">Multi-stream sensor time synchronisation</span><span class="ev"><a href="#p35" title="Field teams wanted moments, not everything">035</a></span></li><li><span class="sk">Inertial sensor health: bias, drift, thermal dependence</span><span class="ev"><a href="#p25" title="Hardware problems found only after ruining a run">025</a><a href="#p18" title="Historical telemetry could not be joined with current data">018</a></span></li><li><span class="sk">Relative rotation via quaternions; rigid-body kinematics and lever arms</span><span class="ev"><a href="#p49" title="A sample-count request hid a stale sensor-rate assumption">049</a><a href="#p73" title="Ground-truth acceleration read timestamp jitter as motion">073</a></span></li><li><span class="sk">Positioning ground truth: survey phases, motion capture, outside-in fixes</span><span class="ev"><a href="#p54" title="An error join that was already solved, plus one unwritten rule">054</a><a href="#p73" title="Ground-truth acceleration read timestamp jitter as motion">073</a><a href="#p77" title="A self-calibration looked better, then walked away">077</a></span></li><li><span class="sk">Separating a software defect from a change in robot or firmware behaviour</span><span class="ev"><a href="#p51" title="Heat maps turned to smears after one new run">051</a><a href="#p71" title="New firmware fired ping trains; ingest called it corrupt">071</a></span></li><li><span class="sk">Field recorder fleets: device identity, lossy transport, multi-night media</span><span class="ev"><a href="#p60" title="A recorder changed format and stations came up empty">060</a><a href="#p72" title="Clips cut from the wrong recorder, named by its mount point">072</a><a href="#p76" title="Station media held four nights; the pipeline saw one">076</a></span></li><li><span class="sk">Odometry failure modes: sideways creep wheels cannot see, estimators that amplify it</span><span class="ev"><a href="#p102" title="A scan path drew figure eights the wheels could not see">102</a><a href="#p106" title="Camera odometry tracked dirt on its own window">106</a></span></li><li><span class="sk">Frame and heading conventions across teams, settled empirically when undocumented</span><span class="ev"><a href="#p101" title="A beacon overlay vanished when an angle became a compass bearing">101</a><a href="#p111" title="Camera frames could not be mapped without the heading convention">111</a></span></li></ul></details>
 <details class="area reveal"><summary><span class="an">Engineering practice</span><span class="ac">20 skills</span></summary><ul><li><span class="sk">Root-causing rather than symptom-patching</span><span class="ev"><a href="#p13" title="One insert produced hundreds of small files">013</a><a href="#p26" title="Extraction reported success and dropped rows">026</a></span></li><li><span class="sk">Building a minimal reproduction to test hypotheses cheaply</span><span class="ev"><a href="#p13" title="One insert produced hundreds of small files">013</a><a href="#p21" title="A major upgrade with nowhere safe to test it">021</a></span></li><li><span class="sk">Designing destructive operations to be previewable and reversible</span><span class="ev"><a href="#p12" title="Nobody would run the delete">012</a><a href="#p17" title="A type conflict the catalog would not resolve">017</a></span></li><li><span class="sk">Fail-fast, fail-loud design; refusing silent success</span><span class="ev"><a href="#p6" title="One 5,000-line file had made every change risky">006</a><a href="#p37" title="A long job silently mixed two code versions">037</a><a href="#p38" title="Verification called an unmounted share &quot;corrupt data&quot;">038</a></span></li><li><span class="sk">Scoping a fix narrowly; reverting unrelated changes</span><span class="ev"><a href="#p38" title="Verification called an unmounted share &quot;corrupt data&quot;">038</a><a href="#p33" title="Deriving a transform, then choosing not to ship it">033</a></span></li><li><span class="sk">Judgement about when a correct change is not a beneficial one</span><span class="ev"><a href="#p33" title="Deriving a transform, then choosing not to ship it">033</a></span></li><li><span class="sk">Incremental refactoring under continuous delivery</span><span class="ev"><a href="#p6" title="One 5,000-line file had made every change risky">006</a><a href="#p19" title="Derived tables were ad-hoc scripts">019</a></span></li><li><span class="sk">Documenting non-obvious semantics and invisible hazards</span><span class="ev"><a href="#p32" title="The obvious filter column answered a different question">032</a><a href="#p37" title="A long job silently mixed two code versions">037</a><a href="#p28" title="The same input produced different results">028</a></span></li><li><span class="sk">Keeping shared fixes converged across repositories</span><span class="ev"><a href="#p26" title="Extraction reported success and dropped rows">026</a></span></li><li><span class="sk">Writing for handoff and for field users who did not build the tool</span><span class="ev"><a href="#p35" title="Field teams wanted moments, not everything">035</a><a href="#p36" title="Diagnosing a ranging system from raw log lines">036</a></span></li><li><span class="sk">Verifying an assumption before building on it</span><span class="ev"><a href="#p22" title="Exposing analytics to AI assistants safely">022</a><a href="#p28" title="The same input produced different results">028</a></span></li><li><span class="sk">Pass / fail / could-not-measure: checks that can actually fail, tested through real entry points</span><span class="ev"><a href="#p63" title="A pre-flight check that could not have failed">063</a><a href="#p68" title="A chart said a solver stage never ran; it always did">068</a></span></li><li><span class="sk">Validating the instrument before trusting its output; reproducing a baseline exactly first</span><span class="ev"><a href="#p68" title="A chart said a solver stage never ran; it always did">068</a><a href="#p78" title="One station in the array always heard the ping late">078</a><a href="#p58" title="Every clip was silent; the frame counter drifted all night">058</a></span></li><li><span class="sk">Surfacing ambiguity as durable state rather than a silent tie-break</span><span class="ev"><a href="#p50" title="Two runs matched; a hash silently picked the wrong one">050</a><a href="#p64" title="Readings credited to a landmark reached minutes later">064</a></span></li><li><span class="sk">Validation across regimes; auditing borrowed constants before adopting an implementation</span><span class="ev"><a href="#p67" title="A detector passed every test, then missed most events">067</a><a href="#p69" title="Adopting the reference detector made results worse at first">069</a></span></li><li><span class="sk">Vendoring a colleague's code with a pinned upstream and verified parity</span><span class="ev"><a href="#p46" title="A one-shot HTML report needed hosting per run">046</a><a href="#p51" title="Heat maps turned to smears after one new run">051</a></span></li><li><span class="sk">Checking other branches and prior work before rebuilding</span><span class="ev"><a href="#p54" title="An error join that was already solved, plus one unwritten rule">054</a></span></li><li><span class="sk">Splitting a large branch into reviewable stacked changes; recurring findings into a checklist</span><span class="ev"><a href="#p98" title="A branch too large to review; reviews kept finding the same defects">098</a></span></li><li><span class="sk">Running production code read-only on real data before changing it</span><span class="ev"><a href="#p103" title="Recordings refused although the station&#x27;s own log named them">103</a><a href="#p97" title="A position solved by hand from a flattened ranging export">097</a><a href="#p91" title="Clocks placed hours late; their set evidence went uncounted">091</a></span></li><li><span class="sk">Precise cross-team questions, with the answer checked against the owner's code</span><span class="ev"><a href="#p101" title="A beacon overlay vanished when an angle became a compass bearing">101</a></span></li></ul></details>
       </div>
       <div class="techs">
@@ -478,7 +561,7 @@ footer b { font-family: var(--display); color: var(--ink); }
 <div class="tech reveal"><span class="tl">Visualisation</span><span>Plotly, Dash, Panel, matplotlib, Apache Superset, colorcet, Playwright (for observing client state)</span></div>
 <div class="tech reveal"><span class="tl">ML / AI</span><span>ONNX Runtime, XGBoost, OpenCV, NumPy, local LLM serving (vLLM, Ollama), Model Context Protocol, sqlglot, SciPy (signal processing)</span></div>
 <div class="tech reveal"><span class="tl">Infrastructure</span><span>Docker, Kubernetes, Helm, S3-compatible object storage, GitOps workflows (Argo CD), Git worktrees, Airflow, Celery and Redis, Ray / KubeRay, rclone, Textual (terminal UIs)</span></div>
-<div class="tech reveal"><span class="tl">Robotics</span><span>robot log/recording formats, topic-based message streams, transforms, quaternions, IMU and odometry data, acoustic recorders, motion-capture ground truth, downward cameras and visual odometry</span></div>
+<div class="tech reveal"><span class="tl">Sensors &amp; robotics</span><span>robot log/recording formats, topic-based message streams, transforms, quaternions, IMU and odometry data, acoustic recorders, motion-capture ground truth, downward cameras and visual odometry</span></div>
       </div>
     </div>
   </section>
@@ -563,7 +646,7 @@ footer b { font-family: var(--display); color: var(--ink); }
     <div class="contact-card reveal">
       <span class="eyebrow">Contact</span>
       <h2>Let's build something that works in the real world.</h2>
-      <p>Interested in data science, analytics and data or ML engineering work. Based in Houston, TX, and open to travel.</p>
+      <p>Interested in data science, analytics and data or ML engineering roles in any data-heavy industry. Based in Houston, TX, and open to travel.</p>
       <div class="contact-row">
         <code id="email">puppala.madhusudhan6@gmail.com</code>
         <button type="button" class="btn" id="copy">Copy email</button>
@@ -632,7 +715,7 @@ footer b { font-family: var(--display); color: var(--ink); }
   };
   if (!reduce && "IntersectionObserver" in window) {
     root.classList.add("js-motion");
-    document.querySelectorAll(".cards, .skills, .lessons, .techs, .caps, .highlights .wrap").forEach((p) =>
+    document.querySelectorAll(".cards, .skills, .lessons, .techs, .caps, .domains, .highlights .wrap").forEach((p) =>
       [...p.children].forEach((c, i) => c.style.setProperty("--d", i % 6)));
     const io = new IntersectionObserver((es) => es.forEach((e) => {
       if (e.isIntersecting) {
@@ -662,6 +745,7 @@ footer b { font-family: var(--display); color: var(--ink); }
   /* ---------- nav: progress bar + active section ---------- */
   const prog = document.getElementById("progress");
   const navLinks = [...document.querySelectorAll("nav.top .links a")];
+  const rail = document.getElementById("rail"), railLinks = rail ? [...rail.querySelectorAll("a")] : [];
   const onScroll = () => {
     const h = document.documentElement.scrollHeight - innerHeight;
     prog.style.setProperty("--p", h > 0 ? (scrollY / h).toFixed(4) : 0);
@@ -671,6 +755,12 @@ footer b { font-family: var(--display); color: var(--ink); }
       if (s && s.getBoundingClientRect().top < innerHeight * 0.35) cur = a.getAttribute("href");
     }
     navLinks.forEach((a) => a.classList.toggle("on", a.getAttribute("href") === cur));
+    if (rail) {
+      rail.style.setProperty("--p", h > 0 ? (scrollY / h).toFixed(4) : 0);
+      let k = 0;
+      railLinks.forEach((a, i) => { const s = document.querySelector(a.getAttribute("href")); if (s && s.getBoundingClientRect().top < innerHeight * 0.4) k = i; });
+      railLinks.forEach((a, i) => { a.classList.toggle("on", i === k); a.classList.toggle("past", i < k); });
+    }
   };
   addEventListener("scroll", onScroll, { passive: true }); onScroll();
 
@@ -691,102 +781,292 @@ footer b { font-family: var(--display); color: var(--ink); }
     });
   });
 
-  /* ---------- hero: acoustic positioning sketch ---------- */
+  /* ---------- decoding section headings ---------- */
+  if (!reduce && "IntersectionObserver" in window) {
+    const LOW = "abcdefghijklmnopqrstuvwxyz", UP = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+    const decode = (h) => {
+      const final = h.textContent, t0 = performance.now(), dur = 380 + final.length * 22;
+      h.setAttribute("aria-label", final); h.classList.add("decoding");
+      const tick = (now) => {
+        const p = Math.min(1, (now - t0) / dur), shown = Math.floor(p * final.length);
+        let out = "";
+        for (let i = 0; i < final.length; i++) {
+          const ch = final[i];
+          if (i < shown || !/[a-z]/i.test(ch)) out += ch;
+          else { const set = ch === ch.toUpperCase() ? UP : LOW; out += set[(Math.random() * set.length) | 0]; }
+        }
+        h.textContent = out;
+        if (p < 1) requestAnimationFrame(tick); else { h.textContent = final; h.classList.remove("decoding"); h.removeAttribute("aria-label"); }
+      };
+      requestAnimationFrame(tick);
+    };
+    const hio = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { hio.unobserve(e.target); decode(e.target); } }), { rootMargin: "0px 0px -15% 0px" });
+    document.querySelectorAll(".sec-head h2, .contact-card h2").forEach((h) => hio.observe(h));
+  }
+
+  /* ---------- 3D tilt + spotlight on cards ---------- */
+  const finePointer = matchMedia("(pointer: fine)").matches;
+  if (!reduce && finePointer) {
+    document.querySelectorAll(".card, .dom, .cap").forEach((el) => {
+      const max = el.matches(".card") ? 7 : 5;
+      el.addEventListener("pointermove", (e) => {
+        const r = el.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+        el.classList.add("tilt");
+        el.style.setProperty("--mx", (e.clientX - r.left) + "px");
+        el.style.setProperty("--my", (e.clientY - r.top) + "px");
+        el.style.transform = `perspective(900px) rotateX(${((0.5 - y) * max).toFixed(2)}deg) rotateY(${((x - 0.5) * max).toFixed(2)}deg) translateY(-3px)`;
+      });
+      el.addEventListener("pointerleave", () => { el.style.transform = ""; setTimeout(() => el.classList.remove("tilt"), 150); });
+    });
+
+    /* ---------- magnetic buttons ---------- */
+    document.querySelectorAll(".cta .btn, .contact-row .btn, #phase-go, #random").forEach((b) => {
+      b.classList.add("mag");
+      b.addEventListener("pointermove", (e) => {
+        const r = b.getBoundingClientRect(), dx = e.clientX - (r.left + r.width / 2), dy = e.clientY - (r.top + r.height / 2);
+        b.style.transform = `translate(${(dx * 0.22).toFixed(1)}px, ${(dy * 0.35).toFixed(1)}px)`;
+      });
+      b.addEventListener("pointerleave", () => { b.style.transform = ""; });
+    });
+  }
+
+  /* ---------- ambient constellation behind the page ---------- */
+  if (!reduce) {
+    const bg = document.createElement("canvas"); bg.className = "ambient"; bg.setAttribute("aria-hidden", "true"); document.body.prepend(bg);
+    const g = bg.getContext("2d");
+    let BW = 0, BH = 0, pts = [], tone = css("--accent"), on = true;
+    const bsize = () => {
+      const BD = Math.min(2, devicePixelRatio || 1); BW = innerWidth; BH = innerHeight;
+      bg.width = Math.round(BW * BD); bg.height = Math.round(BH * BD); g.setTransform(BD, 0, 0, BD, 0, 0);
+      const n = Math.round(Math.min(80, Math.max(24, (BW * BH) / 18000)));
+      pts = Array.from({ length: n }, () => ({ x: Math.random() * BW, y: Math.random() * BH * 1.6, vx: (Math.random() - 0.5) * 0.14, vy: (Math.random() - 0.5) * 0.14, z: 0.3 + Math.random() * 0.7 }));
+    };
+    const frame = () => {
+      if (!on) return;
+      g.clearRect(0, 0, BW, BH); g.fillStyle = tone; g.strokeStyle = tone; g.lineWidth = 1;
+      const span = BH * 1.6;
+      const P = pts.map((p) => {
+        p.x += p.vx; p.y += p.vy; if (p.x < 0) p.x += BW; else if (p.x > BW) p.x -= BW;
+        return [p.x, (((p.y - scrollY * 0.22 * p.z) % span) + span) % span - BH * 0.3, p.z];
+      });
+      for (let i = 0; i < P.length; i++) for (let j = i + 1; j < P.length; j++) {
+        const dx = P[i][0] - P[j][0], dy = P[i][1] - P[j][1], d = Math.hypot(dx, dy);
+        if (d < 130) { g.globalAlpha = (1 - d / 130) * 0.13; g.beginPath(); g.moveTo(P[i][0], P[i][1]); g.lineTo(P[j][0], P[j][1]); g.stroke(); }
+      }
+      for (const [x, y, z] of P) { g.globalAlpha = 0.18 + 0.22 * z; g.beginPath(); g.arc(x, y, 0.8 + 1.2 * z, 0, Math.PI * 2); g.fill(); }
+      g.globalAlpha = 1; requestAnimationFrame(frame);
+    };
+    bsize(); requestAnimationFrame(frame);
+    addEventListener("resize", bsize);
+    const retone = () => { tone = css("--accent"); };
+    matchMedia("(prefers-color-scheme: dark)").addEventListener("change", retone);
+    new MutationObserver(retone).observe(root, { attributes: true, attributeFilter: ["data-theme"] });
+    document.addEventListener("visibilitychange", () => { on = !document.hidden; if (on) requestAnimationFrame(frame); });
+
+    /* ---------- ticker reacts to scroll speed ---------- */
+    const rows = [...document.querySelectorAll(".ticker .row")];
+    let lastY = scrollY, boost = 0;
+    addEventListener("scroll", () => { boost = Math.min(7, boost + Math.abs(scrollY - lastY) / 45); lastY = scrollY; }, { passive: true });
+    const spin = () => {
+      boost *= 0.93;
+      rows.forEach((r) => r.getAnimations().forEach((a) => (a.playbackRate = 1 + boost)));
+      requestAnimationFrame(spin);
+    };
+    requestAnimationFrame(spin);
+  }
+
+  /* ---------- hero: chaos to order (particles) ---------- */
   const cv = document.getElementById("sonar"), ctx = cv.getContext("2d");
-  const ST = [{ x: 0.1, y: 0.16 }, { x: 0.9, y: 0.12 }, { x: 0.92, y: 0.86 }, { x: 0.08, y: 0.84 }];
-  const LATE = 2, SPEED = 0.42, PERIOD = 1.9;
-  let W = 0, H = 0, D = 1, pings = [], trail = [], heard = ST.map(() => -9), last = -9, running = true, colors = {};
-  const readColors = () => { colors = { ink: css("--ink"), muted: css("--muted"), line: css("--line"), accent: css("--accent"), ping: css("--ping"), surface: css("--surface") }; };
+  const LABELS = ["trend over time", "breakdown by category", "clusters + regression fit", "distribution", "share of total", "spread by group", "density heatmap", "forecast + confidence band"];
+  const PH = { chaos: 2.6, form: 2.4, hold: 2.4, burst: 0.5 };
+    let W = 0, H = 0, D = 1, running = true, colors = {}, dark = true, parts = [], shape = Math.floor(Math.random() * 8), phase = "chaos", phaseT = 0, lastT = 0, mouse = null;
+  const readColors = () => {
+    colors = { ink: css("--ink"), muted: css("--muted"), line: css("--line"), accent: css("--accent"), ping: css("--ping"), surface: css("--surface"), mono: css("--mono") };
+    const m = /^#?([0-9a-f]{2})([0-9a-f]{2})([0-9a-f]{2})/i.exec(colors.surface);
+    dark = m ? (parseInt(m[1], 16) + parseInt(m[2], 16) + parseInt(m[3], 16)) / 3 < 110 : true;
+  };
+  // seeded random so formations are stable across resizes
+  const seeded = (n) => { const s = Math.sin(n * 127.1 + 311.7) * 43758.5453; return s - Math.floor(s); };
+  const gauss = (n) => (seeded(n) + seeded(n + 0.5) + seeded(n + 0.25) - 1.5) / 1.5;
+  const box = () => ({ l: 0.1 * W, r: 0.92 * W, t: 0.2 * H, b: 0.82 * H });
+  // Each formation maps particle index -> target point (normalised inside the chart box; v = 0 at the bottom) + whether it is an outlier.
+  // ar = box width / box height, so round shapes stay round.
+  const pickWeighted = (ws, r) => { const tot = ws.reduce((x, y) => x + y, 0); let k = 0, x = r * tot; while (k < ws.length - 1 && x > ws[k]) x -= ws[k++]; return k; };
+  function target(f, i, out, ar) {
+    const a = seeded(i * 3 + f * 1000), b = seeded(i * 7 + f * 2000 + 1), c = seeded(i * 11 + f * 3000 + 2), sel = i % 20;
+    switch (f) {
+      case 0: { // trend line with filled area
+        const curve = (u) => 0.12 + 0.62 * Math.pow(u, 1.25) + 0.1 * Math.sin(u * 9 + 0.5);
+        if (out) { const u = 0.08 + 0.84 * a; return [u, curve(u) + (b < 0.5 ? -1 : 1) * (0.16 + 0.1 * c)]; }
+        if (sel < 9) return [a, curve(a) + gauss(i) * 0.008];
+        if (sel < 18) return [a, curve(a) * (1 - b * b)];
+        return [a, -0.03 + gauss(i + 9) * 0.004];
+      }
+      case 1: { // bar chart
+        const HS = [0.34, 0.52, 0.44, 0.7, 0.6, 0.86, 0.76, 0.98], k = pickWeighted(HS, a), slot = 1 / HS.length;
+        if (out) return [(k + 0.5) * slot, Math.min(1.12, HS[k] + 0.1 + 0.08 * c)];
+        return [(k + 0.15 + 0.7 * b) * slot, HS[k] * c];
+      }
+      case 2: { // clusters + regression fit
+        const CL = [[0.2, 0.25], [0.5, 0.5], [0.8, 0.78]];
+        if (out) return [0.1 + 0.8 * a, b < 0.5 ? 0.92 - 0.2 * c : 0.05 + 0.15 * c];
+        if (i % 6 === 0) return [a, 0.08 + 0.84 * a + gauss(i) * 0.006];
+        const k = i % 3; return [CL[k][0] + gauss(i + 1) * 0.08, CL[k][1] + gauss(i + 2) * 0.08];
+      }
+      case 3: { // histogram with fitted normal curve
+        const N = 18, pdf = (u) => Math.exp(-Math.pow((u - 0.5) / 0.17, 2) / 2), HS = Array.from({ length: N }, (_, k) => pdf((k + 0.5) / N) * 0.88);
+        if (out) return [b < 0.5 ? 0.02 + 0.06 * a : 0.92 + 0.06 * a, 0.02 + 0.05 * c];
+        if (sel < 5) return [a, pdf(a) * 0.95 + gauss(i) * 0.006];
+        const k = pickWeighted(HS, a); return [(k + 0.1 + 0.8 * b) / N, HS[k] * c];
+      }
+      case 4: { // donut: share of total
+        const SEG = [0.34, 0.24, 0.18, 0.14, 0.1], R = 0.5, cx = 0.5, cy = 0.5;
+        if (out) { const t = a * Math.PI * 2, r = R * (1.18 + 0.12 * b); return [cx + (r * Math.cos(t)) / ar, cy + r * Math.sin(t)]; }
+        const k = pickWeighted(SEG, a); let start = 0; for (let j = 0; j < k; j++) start += SEG[j];
+        const gap = 0.012, t = (start + gap + (SEG[k] - 2 * gap) * b) * Math.PI * 2 - Math.PI / 2, r = R * (0.58 + 0.42 * Math.sqrt(c));
+        return [cx + (r * Math.cos(t)) / ar, cy - r * Math.sin(t)];
+      }
+      case 5: { // box plots
+        const G = [[0.22, 0.38, 0.5, 0.08, 0.66], [0.36, 0.5, 0.64, 0.2, 0.8], [0.3, 0.42, 0.58, 0.12, 0.78], [0.5, 0.64, 0.8, 0.34, 0.95]];
+        const k = i % 4, [q1, med, q3, lo, hi] = G[k], x0 = 0.125 + k * 0.25, hw = 0.075;
+        if (out) return [x0 + gauss(i) * 0.01, b < 0.5 ? lo - 0.06 - 0.06 * c : Math.min(1.1, hi + 0.06 + 0.06 * c)];
+        const r = Math.floor(i / 4) % 20;
+        if (r < 8) { // box outline
+          const per = 2 * (2 * hw) + 2 * (q3 - q1), d = a * per;
+          if (d < 2 * hw) return [x0 - hw + d, q1];
+          if (d < 4 * hw) return [x0 - hw + (d - 2 * hw), q3];
+          if (d < 4 * hw + (q3 - q1)) return [x0 - hw, q1 + (d - 4 * hw)];
+          return [x0 + hw, q1 + (d - 4 * hw - (q3 - q1))];
+        }
+        if (r < 11) return [x0 - hw + 2 * hw * a, med];
+        if (r < 15) return b < (q1 - lo) / (q1 - lo + hi - q3) ? [x0, lo + (q1 - lo) * a] : [x0, q3 + (hi - q3) * a];
+        if (r < 16) return [x0 - hw * 0.5 + hw * a, b < 0.5 ? lo : hi];
+        return [x0 + gauss(i + 3) * hw * 0.5, q1 + (q3 - q1) * c];
+      }
+      case 6: { // density heatmap
+        const CX = 12, CY = 7, heat = (x, y) => 0.015 + 1.4 * Math.exp(-(Math.pow(x - 0.3, 2) / 0.03 + Math.pow(y - 0.65, 2) / 0.05)) + 0.8 * Math.exp(-(Math.pow(x - 0.75, 2) / 0.02 + Math.pow(y - 0.3, 2) / 0.04));
+        const W8 = []; for (let y = 0; y < CY; y++) for (let x = 0; x < CX; x++) W8.push(heat((x + 0.5) / CX, (y + 0.5) / CY));
+        if (out) { const x = Math.floor(a * 3), y = Math.floor(b * 2); return [(x * 4 + 0.5) / CX + 0.02, (y * 6 + 0.5) / CY]; }
+        const k = pickWeighted(W8, a), x = k % CX, y = Math.floor(k / CX);
+        return [(x + 0.08 + 0.84 * b) / CX, (y + 0.08 + 0.84 * c) / CY];
+      }
+      default: { // forecast with a widening confidence band
+        const cut = 0.62, curve = (u) => 0.25 + 0.4 * u + 0.1 * Math.sin(u * 11);
+        if (out) { const u = 0.05 + 0.55 * a; return [u, curve(u) + (b < 0.5 ? -1 : 1) * (0.14 + 0.08 * c)]; }
+        if (sel < 9) { const u = cut * a; return [u, curve(u) + gauss(i) * 0.03]; }   // observed points
+        if (sel < 12) { const u = cut + (1 - cut) * a; return [u, curve(u) + gauss(i) * 0.004]; } // forecast line
+        const u = cut + (1 - cut) * a, w = 0.03 + 0.32 * Math.pow((u - cut) / (1 - cut), 1.2);
+        return [u, curve(u) + (b * 2 - 1) * w];                                          // confidence band
+      }
+    }
+  }
+  const nextShape = () => { let n; do n = Math.floor(Math.random() * LABELS.length); while (n === shape); return n; };
+  const place = (p, f) => {
+    const bx = box(), [u, v] = target(f, p.i, p.out, (bx.r - bx.l) / (bx.b - bx.t));
+    p.tx = bx.l + u * (bx.r - bx.l); p.ty = bx.b - v * (bx.b - bx.t);
+  };
   const size = () => {
     const r = cv.getBoundingClientRect(); D = Math.min(2, devicePixelRatio || 1);
     W = r.width; H = r.height; cv.width = Math.round(W * D); cv.height = Math.round(H * D);
     ctx.setTransform(D, 0, 0, D, 0, 0);
-  };
-  const robotAt = (t) => ({ x: 0.5 + 0.27 * Math.sin(t * 0.32), y: 0.5 + 0.2 * Math.sin(t * 0.64) });
-  const P = (p) => [p.x * W, p.y * H];
-  const scale = () => Math.hypot(W, H);
-  function draw(t) {
-    ctx.clearRect(0, 0, W, H);
-    // survey grid
-    ctx.strokeStyle = colors.line; ctx.lineWidth = 1; ctx.beginPath();
-    for (let i = 1; i < 10; i++) { const x = (i / 10) * W; ctx.moveTo(x, 0); ctx.lineTo(x, H); }
-    for (let i = 1; i < 8; i++) { const y = (i / 8) * H; ctx.moveTo(0, y); ctx.lineTo(W, y); }
-    ctx.stroke();
-    ctx.fillStyle = colors.muted; ctx.font = "10px " + css("--mono");
-    ctx.fillText("PLAN · 1 cell ≈ 1 unit", 10, H - 10);
-    // trail
-    const r = robotAt(t);
-    trail.push(r); if (trail.length > 240) trail.shift();
-    ctx.strokeStyle = colors.accent; ctx.lineWidth = 1.5; ctx.globalAlpha = 0.35; ctx.setLineDash([3, 4]);
-    ctx.beginPath(); trail.forEach((p, i) => { const [x, y] = P(p); i ? ctx.lineTo(x, y) : ctx.moveTo(x, y); }); ctx.stroke();
-    ctx.setLineDash([]); ctx.globalAlpha = 1;
-    // emit
-    if (t - last > PERIOD) { last = t; pings.push({ x: r.x, y: r.y, t0: t, user: false, got: ST.map(() => false) }); }
-    // rings
-    const S = scale();
-    pings = pings.filter((p) => (t - p.t0) * SPEED * S < S * 1.2);
-    for (const p of pings) {
-      const rad = (t - p.t0) * SPEED * S;
-      const [px, py] = P(p);
-      ctx.strokeStyle = p.user ? colors.ping : colors.accent; ctx.lineWidth = 1.4;
-      ctx.globalAlpha = Math.max(0, 0.75 - rad / (S * 1.1));
-      ctx.beginPath(); ctx.arc(px, py, rad, 0, Math.PI * 2); ctx.stroke();
-      ctx.globalAlpha = 1;
-      ST.forEach((s, i) => {
-        const [sx, sy] = P(s), d = Math.hypot(sx - px, sy - py);
-        const delay = i === LATE ? 0.12 * S : 0;
-        if (!p.got[i] && rad >= d + delay) { p.got[i] = true; heard[i] = t; }
-        // measured range line while the ring passes
-        if (rad >= d && rad < d + 0.25 * S) {
-          ctx.strokeStyle = i === LATE ? colors.ping : colors.muted; ctx.globalAlpha = 0.35 * (1 - (rad - d) / (0.25 * S));
-          ctx.beginPath(); ctx.moveTo(px, py); ctx.lineTo(sx, sy); ctx.stroke(); ctx.globalAlpha = 1;
-        }
-      });
+    const n = Math.round(Math.min(1700, Math.max(700, (W * H) / 140)));
+    if (parts.length !== n) {
+      parts = Array.from({ length: n }, (_, i) => ({ i, x: seeded(i + 5) * W, y: seeded(i + 6) * H, vx: 0, vy: 0, out: seeded(i + 99) < 0.014, delay: seeded(i + 42) * 0.7, tx: 0, ty: 0 }));
     }
-    // stations
-    ST.forEach((s, i) => {
-      const [sx, sy] = P(s), age = t - heard[i], late = i === LATE;
-      if (age < 0.8) {
-        ctx.strokeStyle = late ? colors.ping : colors.ink; ctx.globalAlpha = 1 - age / 0.8; ctx.lineWidth = 2;
-        ctx.beginPath(); ctx.arc(sx, sy, 8 + age * 30, 0, Math.PI * 2); ctx.stroke(); ctx.globalAlpha = 1;
+    parts.forEach((p) => place(p, shape));
+  };
+  const flow = (x, y, t) => Math.sin(x * 0.009 + t * 0.35) * Math.cos(y * 0.011 - t * 0.25) * Math.PI * 2;
+  const burst = (cx, cy, power) => {
+    for (const p of parts) {
+      const dx = p.x - cx, dy = p.y - cy, d = Math.hypot(dx, dy) + 1;
+      const f = power * (0.6 + seeded(p.i + 7)) * Math.min(1, 160 / d + 0.3);
+      p.vx += (dx / d) * f; p.vy += (dy / d) * f;
+    }
+  };
+  const setPhase = (name) => { phase = name; phaseT = 0; };
+  function step(dt, t) {
+    phaseT += dt;
+    if (phase === "chaos" && phaseT > PH.chaos) setPhase("form");
+    else if (phase === "form" && phaseT > PH.form) setPhase("hold");
+    else if (phase === "hold" && phaseT > PH.hold) { setPhase("burst"); burst(W / 2, H * 0.55, 5); }
+    else if (phase === "burst" && phaseT > PH.burst) { shape = nextShape(); parts.forEach((p) => place(p, shape)); setPhase("chaos"); }
+    const k60 = dt * 60;
+    for (const p of parts) {
+      if (phase === "chaos" || phase === "burst") {
+        const ang = flow(p.x, p.y, t);
+        p.vx += Math.cos(ang) * 0.06 * k60; p.vy += Math.sin(ang) * 0.06 * k60;
+        const damp = Math.pow(phase === "burst" ? 0.95 : 0.965, k60); p.vx *= damp; p.vy *= damp;
+      } else {
+        const local = Math.max(0, Math.min(1, (phaseT - (phase === "form" ? p.delay : 0)) / 1.1));
+        const pull = phase === "hold" ? 0.09 : 0.012 + 0.08 * local * local;
+        p.vx += (p.tx - p.x) * pull * k60; p.vy += (p.ty - p.y) * pull * k60;
+        const damp = Math.pow(0.8, k60); p.vx *= damp; p.vy *= damp;
+        if (phase === "hold") { p.vx += (seeded(p.i + t) - 0.5) * 0.05; p.vy += (seeded(p.i - t) - 0.5) * 0.05; }
       }
-      ctx.fillStyle = late ? colors.ping : colors.ink;
-      ctx.fillRect(sx - 6, sy - 6, 12, 12);
-      ctx.fillStyle = colors.muted; ctx.font = "10px " + css("--mono");
-      ctx.fillText("ST" + (i + 1) + (late ? " · late" : ""), sx + (s.x > 0.5 ? -64 : 12), sy + (s.y > 0.5 ? -12 : 20));
-    });
-    // robot + fix with uncertainty
-    const [rx, ry] = P(r);
-    const wob = Math.sin(t * 2.1) * 4;
-    ctx.strokeStyle = colors.accent; ctx.globalAlpha = 0.45; ctx.lineWidth = 1;
-    ctx.beginPath(); ctx.ellipse(rx + 6 + wob * 0.3, ry - 4, 16, 10, 0.5, 0, Math.PI * 2); ctx.stroke(); ctx.globalAlpha = 1;
-    ctx.beginPath(); ctx.moveTo(rx + 6 - 5 + wob * 0.3, ry - 4); ctx.lineTo(rx + 6 + 5 + wob * 0.3, ry - 4);
-    ctx.moveTo(rx + 6 + wob * 0.3, ry - 9); ctx.lineTo(rx + 6 + wob * 0.3, ry + 1); ctx.stroke();
-    ctx.fillStyle = colors.accent; ctx.beginPath(); ctx.arc(rx, ry, 5.5, 0, Math.PI * 2); ctx.fill();
-    ctx.fillStyle = colors.surface; ctx.beginPath(); ctx.arc(rx, ry, 2, 0, Math.PI * 2); ctx.fill();
+      if (mouse) {
+        const dx = p.x - mouse.x, dy = p.y - mouse.y, d2 = dx * dx + dy * dy, R = 70;
+        if (d2 < R * R) { const d = Math.sqrt(d2) + 0.01, f = (1 - d / R) * 2.2 * k60; p.vx += (dx / d) * f; p.vy += (dy / d) * f; }
+      }
+      p.x += p.vx * k60; p.y += p.vy * k60;
+      if (phase === "chaos") { // wrap around while drifting
+        if (p.x < -5) p.x += W + 10; else if (p.x > W + 5) p.x -= W + 10;
+        if (p.y < -5) p.y += H + 10; else if (p.y > H + 5) p.y -= H + 10;
+      }
+    }
   }
-  let t0 = performance.now();
-  const loop = (now) => { if (!running) return; draw((now - t0) / 1000); requestAnimationFrame(loop); };
-  const start = () => { if (!running && !reduce) { running = true; requestAnimationFrame(loop); } };
+  function draw(trails) {
+    if (trails) { ctx.globalAlpha = dark ? 0.5 : 0.45; ctx.fillStyle = colors.surface; ctx.fillRect(0, 0, W, H); ctx.globalAlpha = 1; }
+    else ctx.clearRect(0, 0, W, H);
+    // faint axes while a chart is on screen
+    const shown = phase === "form" ? Math.min(1, phaseT / PH.form) : phase === "hold" ? 1 : 0;
+    const bx = box();
+    if (shown > 0 && shape !== 4) {
+      ctx.globalAlpha = 0.6 * shown; ctx.strokeStyle = colors.line; ctx.lineWidth = 1; ctx.beginPath();
+      ctx.moveTo(bx.l, bx.t - 10); ctx.lineTo(bx.l, bx.b); ctx.lineTo(bx.r, bx.b); ctx.stroke(); ctx.globalAlpha = 1;
+    }
+    ctx.globalCompositeOperation = "source-over";
+    ctx.fillStyle = colors.accent; ctx.globalAlpha = dark ? 0.9 : 0.85;
+    for (const p of parts) if (!p.out) ctx.fillRect(p.x - 0.9, p.y - 0.9, 1.8, 1.8);
+    ctx.globalCompositeOperation = "source-over";
+    ctx.globalAlpha = 1; ctx.fillStyle = colors.ping;
+    for (const p of parts) if (p.out) { ctx.beginPath(); ctx.arc(p.x, p.y, 2.4, 0, Math.PI * 2); ctx.fill(); }
+    if (shown > 0.6 || phase === "hold") {
+      ctx.strokeStyle = colors.ping; ctx.globalAlpha = 0.5 * shown; ctx.lineWidth = 1;
+      for (const p of parts) if (p.out) { ctx.beginPath(); ctx.arc(p.x, p.y, 6, 0, Math.PI * 2); ctx.stroke(); }
+      ctx.globalAlpha = 1;
+    }
+    // labels
+    ctx.font = "10px " + colors.mono; ctx.fillStyle = colors.surface; ctx.fillRect(0, 0, W, 28);
+    ctx.fillStyle = colors.muted;
+    ctx.fillText(shown > 0.5 ? "ANSWER · " + LABELS[shape].toUpperCase() : "RAW DATA · " + parts.length.toLocaleString() + " POINTS", 12, 18);
+  }
+  const t0 = performance.now();
+  const loop = (now) => {
+    if (!running) return;
+    const t = (now - t0) / 1000, dt = Math.min(0.05, Math.max(0.001, t - lastT));
+    lastT = t; step(dt, t); draw(true); requestAnimationFrame(loop);
+  };
+  const start = () => { if (!running && !reduce) { running = true; lastT = (performance.now() - t0) / 1000; requestAnimationFrame(loop); } };
+  const staticFrame = () => { phase = "hold"; phaseT = 1; parts.forEach((p) => { p.x = p.tx; p.y = p.ty; }); draw(false); };
   readColors(); size();
   if (reduce) {
-    running = false;
-    for (let k = 0; k < 120; k++) robotAt(k * 0.05) && trail.push(robotAt(k * 0.05));
-    pings = [{ x: 0.55, y: 0.42, t0: 5.2, got: ST.map(() => true) }, { x: 0.55, y: 0.42, t0: 6.3, got: ST.map(() => true) }];
-    last = 99; draw(6.6);
+    running = false; staticFrame();
   } else {
+    ctx.fillStyle = colors.surface; ctx.fillRect(0, 0, W, H);
     requestAnimationFrame(loop);
     new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting && !document.hidden) start(); else running = false; })).observe(cv);
     document.addEventListener("visibilitychange", () => { if (document.hidden) running = false; else start(); });
   }
-  addEventListener("resize", () => { size(); trail = []; if (reduce) draw(6.6); });
-  matchMedia("(prefers-color-scheme: dark)").addEventListener("change", readColors);
-  new MutationObserver(readColors).observe(root, { attributes: true, attributeFilter: ["data-theme"] });
+  addEventListener("resize", () => { size(); if (reduce) staticFrame(); });
+  const recolor = () => { readColors(); if (reduce) staticFrame(); };
+  matchMedia("(prefers-color-scheme: dark)").addEventListener("change", recolor);
+  new MutationObserver(recolor).observe(root, { attributes: true, attributeFilter: ["data-theme"] });
+  const pt = (e) => { const r = cv.getBoundingClientRect(); return { x: e.clientX - r.left, y: e.clientY - r.top }; };
+  cv.addEventListener("pointermove", (e) => { if (e.pointerType === "mouse") mouse = pt(e); });
+  cv.addEventListener("pointerleave", () => { mouse = null; });
   cv.addEventListener("click", (e) => {
-    const r = cv.getBoundingClientRect();
-    const now = (performance.now() - t0) / 1000;
-    pings.push({ x: (e.clientX - r.left) / r.width, y: (e.clientY - r.top) / r.height, t0: reduce ? 6.3 : now, user: true, got: ST.map(() => false) });
-    if (reduce) draw(6.6);
+    if (reduce) { shape = nextShape(); parts.forEach((p) => place(p, shape)); staticFrame(); return; }
+    const p = pt(e); burst(p.x, p.y, 6); shape = nextShape(); parts.forEach((q) => place(q, shape)); setPhase("chaos"); phaseT = PH.chaos * 0.45;
   });
 
   /* ---------- descent: probe line + phase panel ---------- */
